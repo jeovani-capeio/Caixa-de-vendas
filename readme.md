@@ -1,3 +1,6 @@
+<p align="center">
+    <img src = "screenshots/tela_principal.png" width="700">
+</p>
 Um app desktop para controlo de vendas diarias.
 
 Há duas maneiras de executar o app:
