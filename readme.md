@@ -1,0 +1,10 @@
+Um app desktop para controlo de vendas diarias.
+
+Há duas maneiras de executar o app:
+
+# 1. Rodar o arquivo main.py...
+Caso já tenha o PyQt6 instalado. Caso não, instale o PyQt6:
+    pip install PyQt6
+
+# 2. Abra o executavel...
+Dentro da pasta app, abra o arquivo executavel.
